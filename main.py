@@ -5,7 +5,7 @@ from google.adk.cli.fast_api import get_fast_api_app
 from simple_adk_agents.agent import root_agent
 
 
-PROJECT_ID = "gen-lang-client-0405228890"
+PROJECT_ID = "YOUR ROJECTID HERE"
 LOCATION = "us-central1"
 STAGING_BUCKET = "gs://gcp-adk-agents"
 
